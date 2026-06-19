@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Catálogo</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,300;0,400;0,600;0,700;0,800;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Custom cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- NAV -->
+  <nav>
+    <a href="index.html" class="logo">Booking<span>Home</span>.</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="catalogo.html" class="active-link">Catálogo</a></li>
+      <li><a href="chatbot.html">Consulta</a></li>
+    </ul>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+
+  <!-- CATALOGO HERO -->
+  <section id="catalogo-hero">
+    <div class="hero-bg"></div>
+    <div class="hero-grid"></div>
+    <div class="hero-number">— Catálogo</div>
+    <h1 class="hero-title">
+      Explora nuestras<br/><em>propiedades</em>
+    </h1>
+    <div class="hero-sub">
+      <p>Encuentra el lote, terreno o casa prefabricada perfecto para ti. Filtros avanzados para una búsqueda precisa.</p>
+    </div>
+  </section>
+
+  <!-- SEARCH & FILTERS -->
+  <section id="filtros">
+    <div class="filtros-container reveal">
+      <div class="buscador">
+        <input type="text" id="buscadorInput" placeholder="Buscar por nombre, ubicación..." class="buscador-input" />
+        <button class="buscador-btn">🔍</button>
+      </div>
+      <div class="filtros-row">
+        <div class="filtro-group">
+          <label>Tipo</label>
+          <select id="filtroTipo" class="filtro-select">
+            <option value="todos">Todos los tipos</option>
+            <option value="lote">Lote Residencial</option>
+            <option value="casa">Casa Prefabricada</option>
+            <option value="terreno">Terreno Comercial</option>
+            <option value="rural">Terreno Rural</option>
+          </select>
+        </div>
+        <div class="filtro-group">
+          <label>Operación</label>
+          <select id="filtroOperacion" class="filtro-select">
+            <option value="todos">Compra y Alquiler</option>
+            <option value="compra">Compra</option>
+            <option value="alquiler">Alquiler</option>
+          </select>
+        </div>
+        <div class="filtro-group">
+          <label>Precio Min</label>
+          <select id="filtroPrecioMin" class="filtro-select">
+            <option value="0">Sin mínimo</option>
+            <option value="30000">$30,000</option>
+            <option value="50000">$50,000</option>
+            <option value="80000">$80,000</option>
+            <option value="100000">$100,000</option>
+            <option value="150000">$150,000</option>
+          </select>
+        </div>
+        <div class="filtro-group">
+          <label>Precio Max</label>
+          <select id="filtroPrecioMax" class="filtro-select">
+            <option value="9999999">Sin máximo</option>
+            <option value="50000">$50,000</option>
+            <option value="80000">$80,000</option>
+            <option value="100000">$100,000</option>
+            <option value="150000">$150,000</option>
+            <option value="200000">$200,000</option>
+            <option value="300000">$300,000</option>
+          </select>
+        </div>
+        <div class="filtro-group">
+          <label>Metros² Min</label>
+          <select id="filtroMetros" class="filtro-select">
+            <option value="0">Sin mínimo</option>
+            <option value="100">100m²</option>
+            <option value="200">200m²</option>
+            <option value="300">300m²</option>
+            <option value="500">500m²</option>
+            <option value="1000">1000m²</option>
+          </select>
+        </div>
+      </div>
+      <div class="filtros-resultados">
+        <span id="contadorResultados">12 propiedades encontradas</span>
+        <button id="limpiarFiltros" class="btn-limpiar">Limpiar filtros</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- GRID CATÁLOGO -->
+  <section id="catalogo-grid">
+    <div class="catalogo-container">
+      <div class="propiedades-grid" id="propiedadesGrid">
+        
+        <!-- Propiedad 1 -->
+        <div class="propiedad-card reveal" data-tipo="lote" data-operacion="compra" data-precio="85000" data-metros="500">
+          <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=600&q=80" alt="Lote Residencial" class="propiedad-img" />
+          <span class="propiedad-tag">Venta</span>
+          <div class="propiedad-content">
+            <div class="propiedad-tipo">Lote Residencial</div>
+            <h3 class="propiedad-nombre">Barrio Solares del Norte</h3>
+            <div class="propiedad-ubicacion">Zona Norte, Buenos Aires</div>
+            <div class="propiedad-detalles">
+              <span>500m²</span>
+              <span>Terreno listo</span>
+            </div>
+            <div class="propiedad-precio">$85,000</div>
+            <button class="btn-ver-detalle">Ver Detalle</button>
+          </div>
+        </div>
+
+        <!-- Propiedad 2 -->
+        <div class="propiedad-card reveal" data-tipo="casa" data-operacion="compra" data-precio="65000" data-metros="120">
+          <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=600&q=80" alt="Casa Prefabricada" class="propiedad-img" />
+          <span class="propiedad-tag">Venta</span>
+          <div class="propiedad-content">
+            <div class="propiedad-tipo">Casa Prefabricada</div>
+            <h3 class="propiedad-nombre">Modelo Família Plus</h3>
+            <div class="propiedad-ubicacion">Pilar, Buenos Aires</div>
+            <div class="propiedad-detalles">
+              <span>120m²</span>
+              <span>3 Dormitorios</span>
+            </div>
+            <div class="propiedad-precio">$65,000</div>
+            <button class="btn-ver-detalle">Ver Detalle</button>
+          </div>
+        </div>
+
+        <!-- Propiedad 3 -->
+        <div class="propiedad-card reveal" data-tipo="terreno" data-operacion="compra" data-precio="180000" data-metros="1000">
+          <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&q=80" alt="Terreno Comercial" class="propiedad-img" />
+          <span class="propiedad-tag">Venta</span>
+          <div class="propiedad-content">
+            <div class="propiedad-tipo">Terreno Comercial</div>
+            <h3 class="propiedad-nombre">Centro Empresarial Norte</h3>
+            <div class="propiedad-ubicacion">Panamericana Km 45</div>
+            <div class="propiedad-detalles">
+              <span>1,000m²</span>
+              <span>Zona comercial</span>
+            </div>
+            <div class="propiedad-precio">$180,000</div>
+            <button class="btn-ver-detalle">Ver Detalle</button>
+          </div>
+        </div>
+
+        <!-- Propiedad 4 -->
+        <div class="propiedad-card reveal" data-tipo="lote" data-operacion="alquiler" data-precio="1500" data-metros="400">
+          <img src="https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?w=600&q=80" alt="Lote Residencial" class="propiedad-img" />
+          <span class="propiedad-tag alquiler">Alquiler</span>
+          <div class="propiedad-content">
+            <div class="propiedad-tipo">Lote Residencial</div>
+            <h3 class="propiedad-nombre">Quintas del Norte</h3>
+            <div class="propiedad-ubicacion">Tigre, Buenos Aires</div>
+            <div class="propiedad-detalles">
+              <span>400m²</span>
+              <span>Con árboles</span>
+            </div>
+            <div class="propiedad-precio">$1,500/mes</div>
+            <button class="btn-ver-detalle">Ver Detalle</button>
+          </div>
+        </div>
+
+        <!-- Propiedad 5 -->
+        <div class="propiedad-card reveal" data-tipo="casa" data-operacion="compra" data-precio="48000" data-metros="85">
+          <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=600&q=80" alt="Casa Prefabricada" class="propiedad-img" />
+          <span class="propiedad-tag">Venta</span>
+          <div class="propiedad-content">
+            <div class="propiedad-tipo">Casa Prefabricada</div>
+            <h3 class="propiedad-nombre">Modelo Eco Home</h3>
+            <div class="propiedad-ubicacion">Luján, Buenos Aires</div>
+            <div class="propiedad-detalles">
+              <span>85m²</span>
+              <span>2 Dormitorios</span>
+            </div>
+            <div class="propiedad-precio">$48,000</div>
+            <button class="btn-ver-detalle">Ver Detalle</button>
+          </div>
+        </div>
+
+        <!-- Propiedad 6 -->
+        <div class="propiedad-card reveal" data-tipo="rural" data-operacion="compra" data-precio="250000" data-metros="50000">
+          <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=600&q=80" alt="Terreno Rural" class="propiedad-img" />
+          <span class="propiedad-tag">Venta</span>
+          <div class="propiedad-content">
+            <div class="propiedad-tipo">Terreno Rural</div>
+            <h3 class="propiedad-nombre">Estancia Los Pinos</h3>
+            <div class="propiedad-ubicacion">Exaltación de la Cruz</div>
+            <div class="propiedad-detalles">
+              <span>50,000m² (5 has)</span>
+              <span>Ganadería</span>
+            </div>
+            <div class="propiedad-precio">$250,000</div>
+            <button class="btn-ver-detalle">Ver Detalle</button>
+          </div>
+        </div>
+
+        <!-- Propiedad 7 -->
+        <div class="propiedad-card reveal" data-tipo="lote" data-operacion="compra" data-precio="72000" data-metros="800">
+          <img src="https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?w=600&q=80" alt="Lote Residencial" class="propiedad-img" />
+          <span class="propiedad-tag">Venta</span>
+          <div class="propiedad-content">
+            <div class="propiedad-tipo">Lote Residencial</div>
+            <h3 class="propiedad-nombre">Quintas del Valle</h3>
+            <div class="propiedad-ubicacion">José C. Paz, Buenos Aires</div>
+            <div class="propiedad-detalles">
+              <span>800m²</span>
+              <span>Servicios disponibles</span>
+            </div>
+            <div class="propiedad-precio">$72,000</div>
+            <button class="btn-ver-detalle">Ver Detalle</button>
+          </div>
+        </div>
+
+        <!-- Propiedad 8 -->
+        <div class="propiedad-card reveal" data-tipo="casa" data-operacion="alquiler" data-precio="2500" data-metros="150">
+          <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=600&q=80" alt="Casa Prefabricada" class="propiedad-img" />
+          <span class="propiedad-tag alquiler">Alquiler</span>
+          <div class="propiedad-content">
+            <div class="propiedad-tipo">Casa Prefabricada</div>
+            <h3 class="propiedad-nombre">Modelo Classic</h3>
+            <div class="propiedad-ubicacion">San Isidro, Buenos Aires</div>
+            <div class="propiedad-detalles">
+              <span>150m²</span>
+              <span>3 Dormitorios</span>
+            </div>
+            <div class="propiedad-precio">$2,500/mes</div>
+            <button class="btn-ver-detalle">Ver Detalle</button>
+          </div>
+        </div>
+
+        <!-- Propiedad 9 -->
+        <div class="propiedad-card reveal" data-tipo="terreno" data-operacion="compra" data-precio="95000" data-metros="600">
+          <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&q=80" alt="Terreno Comercial" class="propiedad-img" />
+          <span class="propiedad-tag">Venta</span>
+          <div class="propiedad-content">
+            <div class="propiedad-tipo">Terreno Comercial</div>
+            <h3 class="propiedad-nombre">Parque Industrial Oeste</h3>
+            <div class="propiedad-ubicacion">Moreno, Buenos Aires</div>
+            <div class="propiedad-detalles">
+              <span>600m²</span>
+              <span>Zona industrial</span>
+            </div>
+            <div class="propiedad-precio">$95,000</div>
+            <button class="btn-ver-detalle">Ver Detalle</button>
+          </div>
+        </div>
+
+        <!-- Propiedad 10 -->
+        <div class="propiedad-card reveal" data-tipo="lote" data-operacion="compra" data-precio="45000" data-metros="300">
+          <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=600&q=80" alt="Lote Residencial" class="propiedad-img" />
+          <span class="propiedad-tag">Venta</span>
+          <div class="propiedad-content">
+            <div class="propiedad-tipo">Lote Residencial</div>
+            <h3 class="propiedad-nombre">Barrio Los Aromos</h3>
+            <div class="propiedad-ubicacion">Escobar, Buenos Aires</div>
+            <div class="propiedad-detalles">
+              <span>300m²</span>
+              <span>Acceso pavimentado</span>
+            </div>
+            <div class="propiedad-precio">$45,000</div>
+            <button class="btn-ver-detalle">Ver Detalle</button>
+          </div>
+        </div>
+
+        <!-- Propiedad 11 -->
+        <div class="propiedad-card reveal" data-tipo="casa" data-operacion="compra" data-precio="78000" data-metros="180">
+          <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=600&q=80" alt="Casa Prefabricada" class="propiedad-img" />
+          <span class="propiedad-tag">Venta</span>
+          <div class="propiedad-content">
+            <div class="propiedad-tipo">Casa Prefabricada</div>
+            <h3 class="propiedad-nombre">Modelo Premium Suite</h3>
+            <div class="propiedad-ubicacion">Nordelta, Buenos Aires</div>
+            <div class="propiedad-detalles">
+              <span>180m²</span>
+              <span>4 Dormitorios</span>
+            </div>
+            <div class="propiedad-precio">$78,000</div>
+            <button class="btn-ver-detalle">Ver Detalle</button>
+          </div>
+        </div>
+
+        <!-- Propiedad 12 -->
+        <div class="propiedad-card reveal" data-tipo="rural" data-operacion="compra" data-precio="180000" data-metros="25000">
+          <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=600&q=80" alt="Terreno Rural" class="propiedad-img" />
+          <span class="propiedad-tag">Venta</span>
+          <div class="propiedad-content">
+            <div class="propiedad-tipo">Terreno Rural</div>
+            <h3 class="propiedad-nombre">Campo La Esperanza</h3>
+            <div class="propiedad-ubicacion">Cañuelas, Buenos Aires</div>
+            <div class="propiedad-detalles">
+              <span>25,000m² (2.5 has)</span>
+              <span>Agricultura</span>
+            </div>
+            <div class="propiedad-precio">$180,000</div>
+            <button class="btn-ver-detalle">Ver Detalle</button>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contact">
+    <div class="reveal">
+      <div class="contact-eyebrow">— ¿No encontraste?</div>
+      <h2 class="contact-title">
+        Te ayudamos a<br/><em>encontrar</em>
+      </h2>
+      <p class="contact-sub">Cuéntanos qué buscas y nuestro equipo te contactará con opciones personalizadas.</p>
+      <a href="chatbot.html" class="cta-btn">Consultar Ahora <span>→</span></a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-logo">Booking<span>Home</span> © 2025</div>
+    <div class="footer-copy">Tu hogar, tu futuro</div>
+    <div class="footer-socials">
+      <a href="#">Instagram</a>
+      <a href="#">Facebook</a>
+      <a href="#">LinkedIn</a>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
+

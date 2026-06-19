@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Consulta</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,300;0,400;0,600;0,700;0,800;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Custom cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- NAV -->
+  <nav>
+    <a href="index.html" class="logo">Booking<span>Home</span>.</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="catalogo.html">Catálogo</a></li>
+      <li><a href="chatbot.html" class="active-link">Consulta</a></li>
+    </ul>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+
+  <!-- CHATBOT HERO -->
+  <section id="chatbot-hero">
+    <div class="hero-bg"></div>
+    <div class="hero-grid"></div>
+    <div class="hero-number">— Asistencia</div>
+    <h1 class="hero-title">
+      Chatea con<br/><em>nosotros</em>
+    </h1>
+    <div class="hero-sub">
+      <p>Nuestro asistente virtual está disponible para ayudarte a encontrar la propiedad ideal. ¡Escríbenos!</p>
+    </div>
+  </section>
+
+  <!-- CHATBOT INTERFACE -->
+  <section id="chatbot-section">
+    <div class="chatbot-container reveal">
+      <div class="chatbot-header">
+        <div class="chatbot-avatar">
+          BH
+        </div>
+        <div class="chatbot-info">
+          <h3>BookingHome Assistant</h3>
+          <span class="chatbot-status">● En línea</span>
+        </div>
+        <button class="chatbot-clear" id="clearChat">🗑️</button>
+      </div>
+      
+      <div class="chatbot-messages" id="chatMessages">
+        <div class="message bot-message">
+          <div class="message-avatar">BH</div>
+          <div class="message-content">
+            <p>Hola! Bienvenido a BookingHome. Soy tu asistente virtual y estoy aqui para ayudarte a encontrar el lote, terreno o casa prefabricada perfecto para ti.</p>
+            <p>Que tipo de propiedad estas buscando?</p>
+          </div>
+          <div class="message-time">Ahora</div>
+        </div>
+        
+        <div class="quick-options">
+          <button class="quick-option" data-question="lotes">Lotes residenciales</button>
+          <button class="quick-option" data-question="casas">Casas prefabricadas</button>
+          <button class="quick-option" data-question="terrenos">Terrenos comerciales</button>
+          <button class="quick-option" data-question="financiacion">Información de financiación</button>
+        </div>
+      </div>
+
+      <div class="chatbot-input-area">
+        <input type="text" id="chatInput" placeholder="Escribe tu consulta..." class="chat-input" />
+        <button id="sendMessage" class="send-btn">➤</button>
+      </div>
+    </div>
+
+    <!-- INFO CARDS -->
+    <div class="chatbot-info-cards">
+      <div class="info-card reveal">
+        <div class="info-icon">📞</div>
+        <h4>¿Prefères hablar?</h4>
+        <p>Llámanos al <strong>+54 9 11 1234-5678</strong></p>
+        <p>Lunes a Viernes 9:00 - 18:00</p>
+      </div>
+      <div class="info-card reveal" style="transition-delay: 0.1s">
+        <div class="info-icon">📧</div>
+        <h4>¿Email?</h4>
+        <p>Escríbenos a</p>
+        <p><strong>contacto@bookinghome.com</strong></p>
+      </div>
+      <div class="info-card reveal" style="transition-delay: 0.2s">
+        <div class="info-icon">📍</div>
+        <h4>Visítanos</h4>
+        <p>Av. Principal 1234</p>
+        <p>Buenos Aires, Argentina</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- PREGUNTAS FRECUENTES -->
+  <section id="faq">
+    <div class="reveal">
+      <div class="section-label">Preguntas Frecuentes</div>
+      <h2 style="font-size: var(--xl); font-weight: 300;">Resolvemos tus <em>dudas</em></h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item reveal">
+        <div class="faq-question">¿Qué documentos necesito para comprar un lote?</div>
+        <div class="faq-answer">Necesitás DNI, comprobante de ingresos y estado civil. Nosotros te guiamos en todo el proceso.</div>
+      </div>
+      <div class="faq-item reveal">
+        <div class="faq-question">¿Cuánto tiempo tarda la entrega de una casa prefabricada?</div>
+        <div class="faq-answer">El tiempo de entrega oscila entre 30 y 90 días dependiendo del modelo y personalización elegida.</div>
+      </div>
+      <div class="faq-item reveal">
+        <div class="faq-question">¿Ofrecen financiación?</div>
+        <div class="faq-answer">Sí, tenemos planes de financiación propia hasta 60 cuotas fijas sin interés y conexiones con bancos para créditos hipotecarios.</div>
+      </div>
+      <div class="faq-item reveal">
+        <div class="faq-question">¿Los terrenos tienen servicios incluidos?</div>
+        <div class="faq-answer">La mayoría de nuestros lotes incluyen luz, agua y gas. Consultá cada propiedad para más detalles.</div>
+      </div>
+      <div class="faq-item reveal">
+        <div class="faq-question">¿Puedo visitar los terrenos antes de comprar?</div>
+        <div class="faq-answer">¡Por supuesto! Programá una visita guiada contactándonos por este chat o llamándonos.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-logo">Booking<span>Home</span> © 2025</div>
+    <div class="footer-copy">Tu hogar, tu futuro</div>
+    <div class="footer-socials">
+      <a href="#">Instagram</a>
+      <a href="#">Facebook</a>
+      <a href="#">LinkedIn</a>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
+

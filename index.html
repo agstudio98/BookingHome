@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BookingHome</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,300;0,400;0,600;0,700;0,800;1,300;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Custom cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <!-- NAV -->
+  <nav>
+    <a href="index.html" class="logo">Booking<span>Home</span>.</a>
+    <ul class="nav-links">
+      <li><a href="index.html">Inicio</a></li>
+      <li><a href="catalogo.html">Catálogo</a></li>
+      <li><a href="chatbot.html">Consulta</a></li>
+    </ul>
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+  </nav>
+
+  <!-- HERO with CARROUSEL -->
+  <section id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-grid"></div>
+    
+    <!-- Carrousel -->
+    <div class="carrousel-container">
+      <div class="carrousel-track" id="carrouselTrack">
+        <div class="carrousel-slide slide-1">
+          <div class="slide-content">
+            <div class="slide-label">Lotes Residenciales</div>
+            <h2 class="slide-title">Encuentra el terreno<br/><em>de tus sueños</em></h2>
+            <p class="slide-desc">Amplios lotes en las mejores ubicaciones, ideales para construir tu hogar perfecto.</p>
+          </div>
+        </div>
+        <div class="carrousel-slide slide-2">
+          <div class="slide-content">
+            <div class="slide-label">Casas Prefabricadas</div>
+            <h2 class="slide-title">Modularidad y<br/><em>confort</em></h2>
+            <p class="slide-desc">Solutions inteligentes de vivienda rápida, económicas y sustentables.</p>
+          </div>
+        </div>
+        <div class="carrousel-slide slide-3">
+          <div class="slide-content">
+            <div class="slide-label">Terrenos Comerciales</div>
+            <h2 class="slide-title">Invierte en<br/><em>tu futuro</em></h2>
+            <p class="slide-desc">Oportunidades de inversión en terrenos con alto potencial de crecimiento.</p>
+          </div>
+        </div>
+      </div>
+      <div class="carrousel-nav">
+        <button class="carrousel-btn active" data-slide="0"></button>
+        <button class="carrousel-btn" data-slide="1"></button>
+        <button class="carrousel-btn" data-slide="2"></button>
+      </div>
+    </div>
+
+    <div class="hero-number">— Servicio inmobiliario</div>
+    <div class="hero-sub">
+      <p>Transformamos tu sueño de tener un hogar propio en realidad. Lotes, terrenos y casas prefabricadas de calidad.</p>
+      <div style="margin-left:auto; display:flex; flex-direction:column; align-items:center; margin-right:2rem;">
+        <div class="scroll-hint">Explorar</div>
+        <div class="scroll-line"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-wrap">
+    <div class="marquee-track">
+      <span class="marquee-item">Lotes Residenciales <span class="marquee-dot">✦</span></span>
+      <span class="marquee-item">Casas Prefabricadas <span class="marquee-dot">✦</span></span>
+      <span class="marquee-item">Terrenos Comerciales <span class="marquee-dot">✦</span></span>
+      <span class="marquee-item">Asesoría Personalizada <span class="marquee-dot">✦</span></span>
+      <span class="marquee-item">Financiación Flexible <span class="marquee-dot">✦</span></span>
+      <span class="marquee-item">Lotes Residenciales <span class="marquee-dot">✦</span></span>
+      <span class="marquee-item">Casas Prefabricadas <span class="marquee-dot">✦</span></span>
+      <span class="marquee-item">Terrenos Comerciales <span class="marquee-dot">✦</span></span>
+      <span class="marquee-item">Asesoría Personalizada <span class="marquee-dot">✦</span></span>
+      <span class="marquee-item">Financiación Flexible <span class="marquee-dot">✦</span></span>
+    </div>
+  </div>
+
+  <!-- ABOUT / HISTORIA -->
+  <section id="about">
+    <div class="reveal">
+      <div class="section-label">Nuestra Historia</div>
+      <h2 class="about-headline">Una empresa <em>comprometida</em> con tu bienestar</h2>
+      <div class="stats">
+        <div class="stat-item">
+          <div class="stat-number">08+</div>
+          <div class="stat-label">Años de experiencia</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">350</div>
+          <div class="stat-label">Propiedades vendidas</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">120</div>
+          <div class="stat-label">Clientes satisfechos</div>
+        </div>
+        <div class="stat-item">
+          <div class="stat-number">15</div>
+          <div class="stat-label">Proyectos desarrollados</div>
+        </div>
+      </div>
+    </div>
+    <div class="about-body reveal" style="transition-delay: 0.2s">
+      <p>BookingHome es una empresa inmobiliaria dedicada a hacer realidad el sueño de tener un hogar propio. Founded with la convicción de que toda familia merece un espacio donde crear recuerdos.</p>
+      <p>Nos especializamos en lotes, terrenos y casas prefabricadas de la más alta calidad. Our enfoque combina transparencia, honestidad y compromiso con cada uno de nuestros clientes.</p>
+      <p>Desde la elección del terreno hasta la entrega de llaves, te acompañamos en cada paso del proceso. Our equipe está capacitados para brindarte la mejor asesoría personalizada.</p>
+    </div>
+  </section>
+
+  <!-- TIPOS DE LOTES -->
+  <section id="services">
+    <div class="reveal">
+      <div class="section-label">Tipos de Propiedad</div>
+      <h2 style="font-size: var(--xl); font-weight: 300;">Lo que <em>ofrecemos</em></h2>
+    </div>
+    <div class="services-grid">
+      <div class="service-item reveal">
+        <div class="service-num">01</div>
+        <h3 class="service-title">Lotes <em>Residenciales</em></h3>
+        <p class="service-desc">Terrenos ideales para construir tu casa de ensueño. Ubicaciones privilegiadas con todos los servicios.</p>
+        <div class="service-tags">
+          <span class="service-tag">Desde 300m²</span>
+          <span class="service-tag">Servicios incluidos</span>
+          <span class="service-tag">Barrios cerrados</span>
+          <span class="service-tag">Seguridad 24hs</span>
+        </div>
+      </div>
+      <div class="service-item reveal" style="transition-delay:0.1s">
+        <div class="service-num">02</div>
+        <h3 class="service-title">Casas <em>Prefabricadas</em></h3>
+        <p class="service-desc">Viviendas modulares de rápida construcción. Modernas, sustentables y con diseños personalizados.</p>
+        <div class="service-tags">
+          <span class="service-tag">Entrega rápida</span>
+          <span class="service-tag">Materiales premium</span>
+          <span class="service-tag">Diseño a medida</span>
+          <span class="service-tag">Garantía total</span>
+        </div>
+      </div>
+      <div class="service-item reveal" style="transition-delay:0.2s">
+        <div class="service-num">03</div>
+        <h3 class="service-title">Terrenos <em>Comerciales</em></h3>
+        <p class="service-desc">Invierte en lotes con alto potencial de valorización. Perfectos para negocios y desarrollos.</p>
+        <div class="service-tags">
+          <span class="service-tag">Alta valorización</span>
+          <span class="service-tag">Zonas estratégicas</span>
+          <span class="service-tag">Plusvalía garantizada</span>
+          <span class="service-tag">Facilidades de pago</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CATÁLOGO DE LOTES -->
+  <section id="work">
+    <div class="work-header reveal">
+      <h2 class="work-title">Propiedades <em>Destacadas</em></h2>
+      <div class="section-label" style="margin-bottom:0; max-width:200px;">2024 — 2025</div>
+    </div>
+    <div class="projects-grid">
+      <div class="project-card reveal">
+        <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=800&q=80" alt="Lote Residencial" class="project-img" />
+        <div class="project-arrow">↗</div>
+        <div class="project-info">
+          <div class="project-cat">Lote Residencial</div>
+          <div class="project-name">Barrio Solares del Norte</div>
+          <div class="project-year">500m² — $85,000</div>
+        </div>
+      </div>
+      <div class="project-card reveal" style="transition-delay:0.1s">
+        <img src="https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=800&q=80" alt="Casa Prefabricada" class="project-img" />
+        <div class="project-arrow">↗</div>
+        <div class="project-info">
+          <div class="project-cat">Casa Prefabricada</div>
+          <div class="project-name">Modelo Família Plus</div>
+          <div class="project-year">120m² — $65,000</div>
+        </div>
+      </div>
+      <div class="project-card reveal" style="transition-delay:0.15s">
+        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&q=80" alt="Lote Comercial" class="project-img" />
+        <div class="project-arrow">↗</div>
+        <div class="project-info">
+          <div class="project-cat">Lote Comercial</div>
+          <div class="project-name">Centro Empresarial Norte</div>
+          <div class="project-year">1000m² — $180,000</div>
+        </div>
+      </div>
+      <div class="project-card reveal" style="transition-delay:0.2s">
+        <img src="https://images.unsplash.com/photo-1449158743715-0a90ebb6d2d8?w=800&q=80" alt="Lote Residencial" class="project-img" />
+        <div class="project-arrow">↗</div>
+        <div class="project-info">
+          <div class="project-cat">Lote Residencial</div>
+          <div class="project-name">Quintas del Valle</div>
+          <div class="project-year">800m² — $72,000</div>
+        </div>
+      </div>
+      <div class="project-card reveal" style="transition-delay:0.25s">
+        <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=800&q=80" alt="Casa Prefabricada" class="project-img" />
+        <div class="project-arrow">↗</div>
+        <div class="project-info">
+          <div class="project-cat">Casa Prefabricada</div>
+          <div class="project-name">Modelo Eco Home</div>
+          <div class="project-year">85m² — $48,000</div>
+        </div>
+      </div>
+      <div class="project-card reveal" style="transition-delay:0.3s">
+        <img src="https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=800&q=80" alt="Terreno Rural" class="project-img" />
+        <div class="project-arrow">↗</div>
+        <div class="project-info">
+          <div class="project-cat">Terreno Rural</div>
+          <div class="project-name">Estancia Los Pinos</div>
+          <div class="project-year">5 has — $250,000</div>
+        </div>
+      </div>
+    </div>
+    <div class="reveal" style="text-align: center; margin-top: 4rem;">
+      <a href="catalogo.html" class="cta-btn">Ver Catálogo Completo <span>→</span></a>
+    </div>
+  </section>
+
+  <!-- TIPOS DE PAGO -->
+  <section id="process">
+    <div class="reveal">
+      <div class="section-label">Formas de Pago</div>
+      <h2 style="font-size: var(--xl); font-weight: 300;">Facilidades <em>para ti</em></h2>
+    </div>
+    <div class="process-list">
+      <div class="process-step reveal">
+        <div class="process-step-title">Contado</div>
+        <div class="process-step-desc"> Pago total inmediato con descuentos especiales de hasta 15%. La forma más conveniente y con beneficios exclusivos.</div>
+      </div>
+      <div class="process-step reveal">
+        <div class="process-step-title">Financiación Propia</div>
+        <div class="process-step-desc">Planes de hasta 60 cuotas fijas sin interés. Aprobación inmediata y trámites simples. Tu hogar, tu ritmo.</div>
+      </div>
+      <div class="process-step reveal">
+        <div class="process-step-title">Crédito Bancario</div>
+        <div class="process-step-desc">Te conectamos con las mejores entidades bancarias. Asesoramiento gratuito para gestionar tu crédito hipotecario.</div>
+      </div>
+      <div class="process-step reveal">
+        <div class="process-step-title">Payment Exchange</div>
+        <div class="process-step-desc">Aceptamos intercambio de propiedades. Si tienes una propiedad y buscas mudarte,，我们可以 ofrecerle una solución.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contact">
+    <div class="reveal">
+      <div class="contact-eyebrow">— Hablemos</div>
+      <h2 class="contact-title">
+        Encuentra tu<br/><em>hogar ideal</em>
+      </h2>
+      <p class="contact-sub">Estamos listos para ayudarte. Contáctanos y descubre la propiedad perfecta para ti y tu familia.</p>
+      <a href="chatbot.html" class="cta-btn">Iniciar Consulta <span>→</span></a>
+      <div class="contact-details">
+        <div class="contact-item">
+          <div class="contact-item-label">WhatsApp</div>
+          <div class="contact-item-value">+54 9 11 1234-5678</div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-item-label">Email</div>
+          <div class="contact-item-value">contacto@bookinghome.com</div>
+        </div>
+        <div class="contact-item">
+          <div class="contact-item-label">Ubicación</div>
+          <div class="contact-item-value">Buenos Aires, Argentina</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-logo">Booking<span>Home</span> © 2026</div>
+    <div class="footer-copy"><span>Ag Studio 2026</span></div>
+    <div class="footer-socials">
+      <a href="#">Instagram</a>
+      <a href="#">Facebook</a>
+      <a href="#">LinkedIn</a>
+    </div>
+  </footer>
+
+  <script src="main.js"></script>
+</body>
+</html>
+
